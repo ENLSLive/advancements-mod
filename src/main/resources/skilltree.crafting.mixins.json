@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.enls.skilltree.mixin.crafting",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["CraftingScreenHandlerMixin"],
+  "client": [],
+  "injectors": { "defaultRequire": 1 }
+}

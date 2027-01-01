@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.enls.skilltree.mixin.combat",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "PlayerAttackMixin",
+    "LivingEntityBlockingMixin"
+  ],
+  "client": [],
+  "injectors": { "defaultRequire": 1 }
+}

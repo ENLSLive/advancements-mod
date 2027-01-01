@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "skilltree",
+  "version": "${version}",
+  "name": "Advancement Skill Tree",
+  "description": "Earn skill points from advancements and spend them to unlock game mechanics.",
+  "authors": [
+    "ENLS"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.enls.skilltree.SkillTreeMod"
+    ],
+    "client": [
+      "dev.enls.skilltree.client.SkillTreeClient"
+    ]
+  },
+  "mixins": [
+    "skilltree.core.mixins.json",
+    "skilltree.crafting.mixins.json",
+    "skilltree.interact.mixins.json",
+    "skilltree.movement.mixins.json",
+    "skilltree.combat.mixins.json",
+    "skilltree.ui.mixins.json",
+    "skilltree.inventory.mixins.json",
+    "skilltree.world.mixins.json",
+    "skilltree.hard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.9.0",
+    "fabric": "*",
+    "minecraft": "1.16.1"
+  }
+}

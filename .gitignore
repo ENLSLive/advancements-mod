@@ -1,0 +1,24 @@
+# Gradle and build output
+.gradle/
+build/
+out/
+bin/
+
+# Dev game instance and logs
+run/
+*.log
+hs_err_pid*
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local design notes
+/docs/
+
+# Local tool settings
+/.claude/
+CLAUDE.md

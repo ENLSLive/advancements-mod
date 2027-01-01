@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.enls.skilltree.mixin.inventory",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "ArmorItemMixin",
+    "ArmorSlotMixin",
+    "ElytraItemMixin",
+    "InputSlotFillerMixin",
+    "PlayerInventoryMixin",
+    "PlayerScreenHandlerMixin",
+    "ScreenHandlerMixin",
+    "ServerPlayNetworkHandlerOffhandMixin",
+    "SlotIndexAccessor",
+    "SlotMixin"
+  ],
+  "client": [
+    "HandledScreenMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.enls.skilltree.mixin.core",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["PlayerEntityMixin", "ServerPlayerEntityMixin", "PlayerAdvancementTrackerMixin"],
+  "client": [],
+  "injectors": { "defaultRequire": 1 }
+}
